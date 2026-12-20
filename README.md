@@ -2,6 +2,8 @@
 
 **Prototype non officiel proposé à Praxis.** Un espace pour déposer une mesure, en débattre et tester le décompte d’une consultation locale. Aucune affiliation, aucun accès aux comptes de Praxis. Utiliser uniquement des données fictives et un mot de passe réservé à la démonstration.
 
+**Équipe technique de Praxis** · [Héberger la V2 sur votre serveur et la tester à distance](HEBERGEMENT.md)
+
 ![Écran de démonstration](docs/accueil.png)
 
 ## Lancer sur son ordinateur
