@@ -1,0 +1,11 @@
+node_modules/
+.local/
+.env*
+*.log
+*.zip
+*.sql.gz
+*.dump
+*.pem
+*.key
+PLAN.md
+MESSAGE*

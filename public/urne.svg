@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230">
+<defs>
+ <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#06263f" opacity=".27"/></pattern>
+ <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V4" stroke="#06263f" stroke-width="1.5"/></pattern>
+ <g id="col" stroke="#06263f" fill="white" stroke-width="1.3"><path d="M0 0h17v4l-3 3v46l3 3v3H0v-3l3-3V7L0 4Z"/><path d="M1 4h15M3 8h11M3 53h11M1 56h15M6 10v41m3-41v41m3-41v41"/></g>
+ <path id="spark" d="M0-10 2-2 10 0 2 2 0 10-2 2-10 0-2-2Z"/>
+</defs>
+<circle fill="#f3d9d4" cx="271" cy="125" r="102"/><circle cx="271" cy="125" r="102" fill="url(#dots)"/>
+<path fill="#d7e3ed" d="M9 194q5-35 47-28 1-27 28-24 8-40 50-17h244q31-36 59 12 29-8 36 30 25-2 33 27Z"/>
+<g fill="#06263f"><use href="#spark" x="76" y="106"/><use href="#spark" x="390" y="36"/><use href="#spark" x="468" y="123"/></g>
+<g fill="#c10e00"><use href="#spark" x="183" y="49"/><use href="#spark" x="342" y="90"/></g>
+<g transform="translate(298 94)" stroke="#06263f" fill="#fff" stroke-width="2">
+<path d="M60 0v-37" /><path fill="#06263f" stroke="none" d="M61-36l10-1v16l-10 1z"/><path stroke="none" d="M71-37l11 3v16l-11-3z"/><path stroke="none" fill="#c10e00" d="M82-34l10-1v16l-10 1z"/>
+<path d="M-18 25 60-2l78 27v7H-18Z"/><path fill="url(#hatch)" d="m6 22 54-18 54 18Z"/>
+<use href="#col" x="-8" y="32"/><use href="#col" x="16" y="32"/><use href="#col" x="40" y="32"/><use href="#col" x="64" y="32"/><use href="#col" x="88" y="32"/><use href="#col" x="112" y="32"/>
+<path d="M-13 91h147v5H-13ZM-21 96h163v5H-21Z"/></g>
+<g stroke="#06263f" stroke-linejoin="round" stroke-width="2.6">
+<path d="M71 197h399" stroke-width="3"/><path d="M100 204h56m214 0h54M51 197h11m417 0h18" stroke-width="1.5"/>
+<path fill="#06263f" d="M126 124h193v74H126Z"/><path fill="white" d="M174 127h145v71H174Z"/>
+<path fill="#edf3f7" d="m117 121 50-24h160l-45 24z"/><path fill="#fff" d="M117 121h210v12H117Z"/><path fill="url(#hatch)" d="M117 121h57v12h-57z"/>
+<path d="M173 111h105" stroke-width="5" stroke-linecap="round"/>
+<path fill="#fff" d="m177 111-26-56 91-37 34 82-25 11Z"/>
+<path fill="url(#hatch)" stroke="none" d="m177 111-26-56 7-3 27 59Z"/>
+<path fill="none" stroke="#c10e00" stroke-width="10" d="m193 72 20 9 19-40"/>
+<path fill="none" d="M128 85l-22-9m32-6-20-20m10 46h-12m168-42 20-18m-14 32 28-9m-29 22h12"/>
+</g>
+<g transform="translate(245 165) scale(2.1)" fill="#c10e00"><use href="#spark"/><use href="#spark" transform="rotate(45) scale(.8)"/></g>
+<path fill="url(#dots)" d="M95 211h340l-103 6H157Z"/>
+</svg>
